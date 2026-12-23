@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 36" width="800" height="36">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD6E0" stop-opacity="0.2" />
+      <stop offset="25%" stop-color="#F7A8B8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#FFD6A5" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#C8B6FF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E8DAFF" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .twinkle-1 { animation: twinkle 2.8s ease-in-out infinite; transform-origin: 200px 18px; }
+      .twinkle-2 { animation: twinkle 2.8s ease-in-out 0.9s infinite; transform-origin: 400px 18px; }
+      .twinkle-3 { animation: twinkle 2.8s ease-in-out 1.8s infinite; transform-origin: 600px 18px; }
+      @keyframes twinkle {
+        0%, 100% { transform: scale(0.75); opacity: 0.55; }
+        50% { transform: scale(1.18); opacity: 1; }
+      }
+    </style>
+  </defs>
+  <path d="M20,18 Q110,6 200,18 T380,18 T560,18 T780,18" fill="none" stroke="url(#waveGrad)" stroke-width="2.5" stroke-linecap="round" />
+  <path class="twinkle-1" d="M200,9 L202.4,15.6 L209,18 L202.4,20.4 L200,27 L197.6,20.4 L191,18 L197.6,15.6 Z" fill="#F7A8B8" />
+  <path class="twinkle-2" d="M400,7 L403,15 L411,18 L403,21 L400,29 L397,21 L389,18 L397,15 Z" fill="#FFD6A5" />
+  <path class="twinkle-3" d="M600,9 L602.4,15.6 L609,18 L602.4,20.4 L600,27 L597.6,20.4 L591,18 L597.6,15.6 Z" fill="#C8B6FF" />
+</svg>
