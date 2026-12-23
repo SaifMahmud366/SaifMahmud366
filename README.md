@@ -3,7 +3,7 @@
   on both light & dark themes — never dark/muddy)
 ============================================================= -->
 <div align="center">
-  <img width="100%" alt="hi, i'm saif" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E0,50:FFE5C4,100:E8DAFF&height=210&section=header&text=hi,%20i'm%20saif%20%E2%9C%A6&fontSize=44&fontColor=5E4B56&fontAlignY=38&desc=cozy%20corner%20of%20games,%20curiosities%20and%20little%20builds&descSize=16&descColor=7A6170&descAlignY=60&animation=fadeIn" />
+  <img width="100%" alt="hi, i'm saif" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD6E0,50:FFE5C4,100:E8DAFF&height=210&section=header&text=hi,%20i'm%20saif%20%E2%9C%A6&fontSize=44&fontColor=5E4B56&fontAlignY=38&desc=the%20corner%20of%20games,%20curiosities%20and%20little%20builds&descSize=16&descColor=7A6170&descAlignY=60&animation=fadeIn" />
 
   <!-- Animated typing subtitle (soft Quicksand font, adapts text color for contrast) -->
   <picture>
@@ -112,7 +112,7 @@
 
   <!-- Smooth 31-day activity curve -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SaifMahmud366&bg_color=231E2A&color=F5E6EA&line=FFB3C6&point=FFD6A5&area=true&area_color=4A314D&title_color=C8B6FF&hide_border=true&radius=14&custom_title=Cozy%20Coding%20Waves" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SaifMahmud366&bg_color=231E2A&color=F5E6EA&line=FFB3C6&point=FFD6A5&area=true&area_color=4A314D&title_color=C8B6FF&hide_border=true&radius=14&custom_title=My%20Coding%20Waves" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SaifMahmud366&bg_color=FFF8F3&color=5E4B56&line=E07A9A&point=F4A261&area=true&area_color=FADADD&title_color=D46A8C&hide_border=true&radius=14&custom_title=Cozy%20Coding%20Waves" />
     <img width="97%" alt="Saif's Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SaifMahmud366&bg_color=FFF8F3&color=5E4B56&line=E07A9A&point=F4A261&area=true&area_color=FADADD&title_color=D46A8C&hide_border=true&radius=14&custom_title=Cozy%20Coding%20Waves" />
   </picture>
