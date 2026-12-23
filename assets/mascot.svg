@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 185" width="200" height="185">
+  <defs>
+    <style>
+      .bob { animation: bob 3.4s ease-in-out infinite; }
+      .heart { animation: floatHeart 3.2s ease-in-out infinite; transform-origin: 146px 50px; }
+      .steam-1 { animation: steam 3.2s ease-in-out infinite; }
+      .steam-2 { animation: steam 3.2s ease-in-out 1.2s infinite; }
+      .blink { animation: blink 4.5s infinite; transform-origin: 100px 80px; }
+      @keyframes bob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes floatHeart {
+        0%, 100% { transform: translateY(2px) scale(0.92); opacity: 0.7; }
+        50% { transform: translateY(-7px) scale(1.08); opacity: 1; }
+      }
+      @keyframes steam {
+        0% { transform: translateY(4px); opacity: 0; }
+        45% { opacity: 0.7; }
+        100% { transform: translateY(-14px); opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 44%, 48%, 100% { transform: scaleY(1); }
+        46% { transform: scaleY(0.12); }
+      }
+    </style>
+  </defs>
+
+  <!-- Soft pastel halo -->
+  <ellipse cx="100" cy="154" rx="56" ry="10" fill="#E8DAFF" opacity="0.45" />
+
+  <!-- Floating heart -->
+  <path class="heart" d="M146,56 C146,56 135,49 135,42 C135,38 138.5,35.5 142,36 C144.2,36.3 145.5,38 146,39.5 C146.5,38 147.8,36.3 150,36 C153.5,35.5 157,38 157,42 C157,49 146,56 146,56 Z" fill="#FFB3C6" stroke="#8C6270" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Rising cozy steam wisps -->
+  <path class="steam-1" d="M74,40 Q69,32 74,24" fill="none" stroke="#FFD6A5" stroke-width="2.5" stroke-linecap="round" />
+  <path class="steam-2" d="M126,44 Q131,36 126,28" fill="none" stroke="#C8B6FF" stroke-width="2.5" stroke-linecap="round" />
+
+  <g class="bob">
+    <!-- Kitty ears -->
+    <path d="M68,72 L73,44 L91,63 Z" fill="#FFF8F3" stroke="#7A5A66" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M73,65 L75,51 L85,61 Z" fill="#FFD6E0" />
+    <path d="M132,72 L127,44 L109,63 Z" fill="#FFF8F3" stroke="#7A5A66" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M127,65 L125,51 L115,61 Z" fill="#FFD6E0" />
+
+    <!-- Kitty head -->
+    <ellipse cx="100" cy="82" rx="35" ry="29" fill="#FFF8F3" stroke="#7A5A66" stroke-width="2.5" />
+
+    <!-- Pastel head patch -->
+    <path d="M70,70 Q84,56 102,60 Q95,74 79,76 Z" fill="#FFE5C4" opacity="0.85" />
+
+    <!-- Blinking eyes -->
+    <g class="blink">
+      <circle cx="86" cy="80" r="3.4" fill="#5E4B56" />
+      <circle cx="87.2" cy="78.8" r="1.1" fill="#FFFFFF" />
+      <circle cx="114" cy="80" r="3.4" fill="#5E4B56" />
+      <circle cx="115.2" cy="78.8" r="1.1" fill="#FFFFFF" />
+    </g>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="77" cy="88" rx="5.5" ry="3.2" fill="#FFB3C6" opacity="0.7" />
+    <ellipse cx="123" cy="88" rx="5.5" ry="3.2" fill="#FFB3C6" opacity="0.7" />
+
+    <!-- Cute nose & smile -->
+    <circle cx="100" cy="85.5" r="2" fill="#E07A9A" />
+    <path d="M94,89.5 Q97,93 100,89.5 Q103,93 106,89.5" fill="none" stroke="#7A5A66" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Teacup handle -->
+    <path d="M140,104 C159,104 159,134 137,134" fill="none" stroke="#7A5A66" stroke-width="6" stroke-linecap="round" />
+    <path d="M140,104 C159,104 159,134 137,134" fill="none" stroke="#FFE5EC" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Teacup body -->
+    <path d="M56,96 L144,96 L136,138 C134,149 121,154 100,154 C79,154 66,149 64,138 Z" fill="#FFE5EC" stroke="#7A5A66" stroke-width="2.5" stroke-linejoin="round" />
+
+    <!-- Cute stripe & sparkle on cup -->
+    <path d="M61,121 Q100,129 139,121" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.65" />
+    <path d="M100,113 L101.8,118 L106.8,119.8 L101.8,121.6 L100,126.6 L98.2,121.6 L93.2,119.8 L98.2,118 Z" fill="#FFD6A5" />
+
+    <!-- Little paws resting on cup rim -->
+    <ellipse cx="77" cy="96" rx="8" ry="5.5" fill="#FFF8F3" stroke="#7A5A66" stroke-width="2.2" />
+    <ellipse cx="123" cy="96" rx="8" ry="5.5" fill="#FFF8F3" stroke="#7A5A66" stroke-width="2.2" />
+
+    <!-- Tiny pastel retro game controller sticker -->
+    <rect x="74" y="131" width="18" height="11" rx="4" fill="#E8DAFF" stroke="#7A5A66" stroke-width="1.4" transform="rotate(-10 83 136.5)" />
+    <circle cx="86.5" cy="134.5" r="1.1" fill="#E07A9A" />
+    <circle cx="88.5" cy="136.5" r="1.1" fill="#F4A261" />
+    <line x1="77.5" y1="136.5" x2="81.5" y2="136" stroke="#7A5A66" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="79.5" y1="134.2" x2="79.5" y2="138.2" stroke="#7A5A66" stroke-width="1.3" stroke-linecap="round" />
+  </g>
+</svg>
